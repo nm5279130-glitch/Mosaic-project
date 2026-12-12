@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Event Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html" class="active">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="event-details-wrap">
+      <a href="events.html" class="back-link">← Back to All Events</a>
+
+      <article class="event-details">
+        <img id="eventImage" src="imgs/photo_2026-12-11_00-00-20.jpg" alt="Cultural Exchange Day">
+        <div class="event-details-content">
+          <span class="tag">EVENT SPOTLIGHT</span>
+          <h2 id="eventTitle">Cultural Exchange Day</h2>
+          <p id="eventDescription">
+            Join us for a special day where students from different cultures come together to share traditions, stories, food, and experiences. Enjoy fun activities, cultural performances, and meet new friends!
+          </p>
+
+          <div class="event-meta-grid">
+            <div class="event-meta-item" id="eventDate">Date: January 15, 2027</div>
+            <div class="event-meta-item" id="eventLocation">Location: University Campus</div>
+            <div class="event-meta-item" id="eventTime">Time: 10:00 AM</div>
+          </div>
+
+          <button id="rsvpButton" class="btn-primary" type="button">RSVP — I'm Coming</button>
+          <p id="rsvpMessage" hidden>Thank you! Your attendance is confirmed.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    const rsvpButton = document.getElementById("rsvpButton");
+    const rsvpMessage = document.getElementById("rsvpMessage");
+
+    rsvpButton.addEventListener("click", function () {
+      rsvpMessage.hidden = false;
+      rsvpButton.disabled = true;
+      rsvpButton.textContent = "RSVP Confirmed ✓";
+    });
+
+    const eventId = new URLSearchParams(window.location.search).get("event");
+    const eventTitle = document.getElementById("eventTitle");
+    const eventImage = document.getElementById("eventImage");
+    const eventDescription = document.getElementById("eventDescription");
+    const eventDate = document.getElementById("eventDate");
+    const eventLocation = document.getElementById("eventLocation");
+    const eventTime = document.getElementById("eventTime");
+
+    const eventData = {
+      "1": {
+        title: "Cultural Exchange Day",
+        image: "imgs/photo_2026-12-11_00-14-00.jpg",
+        description: "A special day where students from different cultures come together to share traditions, stories, food, and experiences. Enjoy interactive booths, cultural performances, and meet new friends!",
+        date: "January 15, 2027",
+        location: "University Campus",
+        time: "10:00 AM"
+      },
+      "2": {
+        title: "International Festival",
+        image: "imgs/photo_2026-12-11_00-01-47.jpg",
+        description: "Celebrate different cultures with live music, global food tastings, heritage exhibitions, and unforgettable performances from our diverse campus community.",
+        date: "February 10, 2027",
+        location: "Main University Hall",
+        time: "11:00 AM"
+      },
+      "3": {
+        title: "Sports Day",
+        image: "imgs/photo_2026-12-11_00-17-46.jpg",
+        description: "Enjoy a fun-filled day of friendly sports, teamwork, relay races, and exciting team challenges open to all skill levels.",
+        date: "March 5, 2027",
+        location: "University Sports Ground",
+        time: "9:00 AM"
+      }
+    };
+
+    const selectedEvent = eventData[eventId] || eventData["1"];
+    eventTitle.textContent = selectedEvent.title;
+    eventImage.src = selectedEvent.image;
+    eventImage.alt = selectedEvent.title;
+    eventDescription.textContent = selectedEvent.description;
+    eventDate.textContent = "Date: " + selectedEvent.date;
+    eventLocation.textContent = "Location: " + selectedEvent.location;
+    eventTime.textContent = "Time: " + selectedEvent.time;
+  </script>
+
+</body>
+</html>

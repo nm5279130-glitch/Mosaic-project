@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + About -->
+    <section class="top-section">
+      <div class="hero-img">
+        <img src="imgs/photo_2026-12-10_23-08-58.jpg" alt="MOSAIC Club community">
+        <div class="hero-text">
+          <span class="tag">Every Piece Belongs</span>
+          <h2>Experience Belonging, Creativity and Unity</h2>
+          <p>Join MOSAIC and celebrate diversity, friendship, and meaningful connections. Be a part of a vibrant community where you truly belong.</p>
+          <div class="hero-actions">
+            <a href="index8.html" class="btn-primary">RSVP &amp; Join ↗</a>
+            <a href="events.html" class="btn-outline">Explore Events</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-side">
+        <span class="section-tag">About Us</span>
+        <h2>Who We Are</h2>
+        <p>
+          MOSAIC is a dynamic community dedicated to fostering inclusion
+          and building meaningful relationships among all students.
+          Founded in 2025, the club aims to bring different people together,
+          celebrate our differences, and create a space where everyone
+          feels seen, heard, and valued.
+        </p>
+        <p>
+          At MOSAIC, we believe that every piece matters. Through events,
+          workshops, and activities, we celebrate diversity and create
+          opportunities for members to connect, grow, and thrive together.
+        </p>
+
+        <div class="about-imgs">
+          <img src="imgs/photo_2026-12-10_23-12-08.jpg" alt="MOSAIC Members">
+          <img src="imgs/photo_2026-12-10_23-11-02.jpg" alt="MOSAIC Friends">
+        </div>
+
+        <blockquote class="quote">
+          "Every piece is different, but together we make one beautiful picture. That is MOSAIC."
+          <span>— MOSAIC CLUB</span>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="home-events-section">
+      <div class="section-heading">
+        <span class="section-tag">Mark Your Calendar</span>
+        <h2>Upcoming <span>Events</span></h2>
+        <p>Workshops, screenings, and cultural gatherings open to every student on campus.</p>
+      </div>
+
+      <div class="events">
+        <article class="event-card">
+          <img src="imgs/photo_2026-12-10_23-13-00.jpg" alt="Guest Speaker Night">
+          <span class="event-tag">Speaker Night</span>
+          <div class="event-info">
+            <div class="date"><span>28</span>SEP</div>
+            <div>
+              <h3>Guest Speaker Night</h3>
+              <p>Join our talk on leadership, creativity and self-growth.<br>6:00 PM • Main Hall • Free entry</p>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="index8.html" class="rsvp">RSVP</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <img src="imgs/photo_2026-12-10_23-13-47.jpg" alt="International Movie Screening">
+          <span class="event-tag">Cinema &amp; Culture</span>
+          <div class="event-info">
+            <div class="date"><span>30</span>SEP</div>
+            <div>
+              <h3>International Movie Screening</h3>
+              <p>Join us for a curated global film screening &amp; discussion.<br>7:00 PM • Campus Cinema • Free entry</p>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="index8.html" class="rsvp">RSVP</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <img src="imgs/photo_2026-12-10_23-22-12.jpg" alt="Arts and Culture Day">
+          <span class="event-tag">Arts &amp; Culture Day</span>
+          <div class="event-info">
+            <div class="date"><span>02</span>OCT</div>
+            <div>
+              <h3>Arts &amp; Culture Day</h3>
+              <p>Hands-on cultural arts, crafts, and food from around the world.<br>1:00 PM • Student Plaza • Open for all</p>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="index8.html" class="rsvp">RSVP</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <h2>Newsletter</h2>
+      <h1>Stay Updated with MOSAIC</h1>
+      <p>Subscribe to our newsletter for the latest events, stories, and opportunities from the MOSAIC community.</p>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletterMsg" class="newsletter-msg" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("newsletterForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("newsletterMsg").textContent =
+        "Thank you for subscribing! You'll hear from MOSAIC soon.";
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

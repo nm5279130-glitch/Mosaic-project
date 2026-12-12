@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Upcoming Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html" class="active">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag">CALENDAR &amp; ACTIVITIES</span>
+        <h1>Upcoming Events</h1>
+        <p>Discover our upcoming cultural exchanges, festivals, and campus sports days.</p>
+      </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="events-toolbar">
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search events by name..." aria-label="Search events">
+          </div>
+          <a href="index8.html" class="btn-outline">Register for an Event ↗</a>
+        </div>
+
+        <section id="eventsList">
+          <article class="event-card">
+            <img src="imgs/photo_2026-12-11_00-14-00.jpg" alt="Cultural Exchange Day">
+            <div class="event-card-body">
+              <h3>Cultural Exchange Day</h3>
+              <p><strong>Date:</strong> January 15, 2027</p>
+              <p><strong>Location:</strong> University Campus</p>
+              <a href="event-details.html?event=1" class="btn-primary">View Details →</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img src="imgs/photo_2026-12-11_00-01-47.jpg" alt="International Festival">
+            <div class="event-card-body">
+              <h3>International Festival</h3>
+              <p><strong>Date:</strong> February 10, 2027</p>
+              <p><strong>Location:</strong> Main University Hall</p>
+              <a href="event-details.html?event=2" class="btn-primary">View Details →</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img src="imgs/photo_2026-12-11_00-17-46.jpg" alt="Sports Day">
+            <div class="event-card-body">
+              <h3>Sports Day</h3>
+              <p><strong>Date:</strong> March 5, 2027</p>
+              <p><strong>Location:</strong> University Sports Ground</p>
+              <a href="event-details.html?event=3" class="btn-primary">View Details →</a>
+            </div>
+          </article>
+        </section>
+
+        <p id="noResults" hidden>No events match your search. Try another keyword!</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById("searchInput");
+    const events = document.querySelectorAll("#eventsList .event-card");
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", function () {
+      const searchValue = searchInput.value.trim().toLowerCase();
+      let found = 0;
+
+      events.forEach(function (eventCard) {
+        const eventName = eventCard.querySelector("h3").textContent.toLowerCase();
+        if (eventName.includes(searchValue)) {
+          eventCard.hidden = false;
+          found++;
+        } else {
+          eventCard.hidden = true;
+        }
+      });
+
+      noResults.hidden = found !== 0;
+    });
+  </script>
+
+</body>
+</html>

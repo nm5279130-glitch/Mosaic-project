@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag">GET IN TOUCH</span>
+        <h1>Contact MOSAIC</h1>
+        <p>We would love to hear from you! Reach out for collaborations, event ideas, or membership questions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-layout">
+          <aside class="info-panel">
+            <h2>Get in Touch</h2>
+            <p>Our student coordinators are happy to answer questions and help you find your place in MOSAIC.</p>
+
+            <ul class="info-list">
+              <li>
+                <div>
+                  <strong>Email</strong>
+                  <span>mosaic@example.com</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Location</strong>
+                  <span>University Campus — Student Activities Center</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Club Hours</strong>
+                  <span>Sunday – Thursday • 10:00 AM – 4:00 PM</span>
+                </div>
+              </li>
+            </ul>
+
+            <p>Ready to become a member right away?</p>
+            <a href="index8.html" class="btn-outline">Back to Registration →</a>
+          </aside>
+
+          <div class="form-card">
+            <h2>Contact Form</h2>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@university.edu" required>
+              </div>
+
+              <div class="form-group">
+                <label for="messageInput">Message</label>
+                <textarea id="messageInput" rows="5" placeholder="Write your message to the MOSAIC team..." required></textarea>
+              </div>
+
+              <button type="submit">Send Message</button>
+            </form>
+
+            <p id="confirmation" class="form-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      document.getElementById("confirmation").textContent =
+        "Thank you! Your message has been received.";
+
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

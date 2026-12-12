@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Join Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag">MEMBERSHIP &amp; RSVP</span>
+        <h1>Join Our Community</h1>
+        <p>Every Piece Belongs! Become a part of MOSAIC and participate in our workshops, exhibitions, and club events.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-layout">
+          <aside class="info-panel">
+            <h2>Welcome to MOSAIC</h2>
+            <p>Whether you want to lead cultural nights, compete in games, or meet friends across campus, your piece completes our picture.</p>
+
+            <ul class="info-list">
+              <li>
+                <div>
+                  <strong>Inclusive Campus Network</strong>
+                  <span>Connect with 500+ students from diverse backgrounds.</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Events &amp; Workshops</strong>
+                  <span>Priority access to festivals, speaker nights, and game evenings.</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Creative Teams</strong>
+                  <span>Contribute to media, event planning, or student activities.</span>
+                </div>
+              </li>
+            </ul>
+
+            <p>Have a question before registering?</p>
+            <a href="contact.html" class="btn-outline">Contact MOSAIC →</a>
+          </aside>
+
+          <div class="form-card">
+            <h2>Registration Form</h2>
+            <form id="registrationForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@university.edu" required>
+              </div>
+
+              <div class="form-group">
+                <label for="country">Country</label>
+                <input type="text" id="country" placeholder="Your home country" required>
+              </div>
+
+              <div class="form-group">
+                <label for="event">Event Choice</label>
+                <select id="event" required>
+                  <option value="">Choose an Event</option>
+                  <option value="Workshop">Workshop</option>
+                  <option value="Exhibition">Exhibition</option>
+                  <option value="Club Event">Club Event</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="reason">Reason for Joining</label>
+                <textarea id="reason" rows="4" placeholder="Tell us a little about what excites you about MOSAIC..."></textarea>
+              </div>
+
+              <button type="submit">Register Now</button>
+            </form>
+
+            <p id="message" class="form-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("registrationForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      document.getElementById("message").textContent =
+        "Thank you! Your registration was successful.";
+
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

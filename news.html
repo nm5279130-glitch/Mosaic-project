@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOSAIC — Latest News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="logo">MOSAIC<span>.</span></a>
+
+      <nav class="links" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="members.html">Members</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+        <a href="news.html" class="active">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="index8.html" class="apply-btn">APPLY NOW ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag">STORIES &amp; UPDATES</span>
+        <h1>Latest News</h1>
+        <p>Stay updated with everything happening at MOSAIC.</p>
+      </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-img">
+              <img src="imgs/photo_2026-12-11_01-13-08.jpg" alt="Culture Day">
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 March 15, 2026</span>
+              <h3>Culture Day Recap</h3>
+              <p>MOSAIC hosted its biggest Culture Day yet — over 15 countries shared their food, music, and traditions. A true mosaic of colors and stories!</p>
+              <button type="button" class="read-more">Read more →</button>
+              <div class="news-extra" hidden>
+                Students gathered across the central plaza for live acoustic folk music, handmade craft booths, and tasting tables featuring dishes prepared by club members.
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-img">
+              <img src="imgs/photo_2026-12-11_01-14-18.jpg" alt="New Members">
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 March 8, 2026</span>
+              <h3>Welcome Our New Members!</h3>
+              <p>We're thrilled to welcome 30 new pieces to our mosaic this semester. New friendships, new talents, same spirit.</p>
+              <button type="button" class="read-more">Read more →</button>
+              <div class="news-extra" hidden>
+                Our spring orientation brought together freshmen and senior organizers for icebreakers, project sign-ups, and team introductions across events and media.
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-img">
+              <img src="imgs/photo_2026-12-11_01-14-59.jpg" alt="Upcoming Tournament">
+            </div>
+            <div class="news-body">
+              <span class="news-date">📅 March 1, 2026</span>
+              <h3>Chess Tournament Announced</h3>
+              <p>Get your boards ready! Our first university-wide chess tournament will take place on April 10th. Registration is now open.</p>
+              <button type="button" class="read-more">Read more →</button>
+              <div class="news-extra" hidden>
+                Open to both casual players and ranked competitors. Reserve your seat early through our Join &amp; Register page to receive match schedules.
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>MOSAIC<span>.</span></h3>
+        <p>Building community across borders since 2025. Every piece belongs.</p>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="members.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="games.html">Games</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="news.html">Latest News</a>
+        <a href="index8.html">Join MOSAIC</a>
+        <a href="contact.html">Get Support</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 MOSAIC Club — Every Piece Belongs.
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".read-more").forEach(function (button) {
+      button.addEventListener("click", function () {
+        const extra = button.nextElementSibling;
+        const isHidden = extra.hidden;
+        extra.hidden = !isHidden;
+        button.textContent = isHidden ? "Show less ↑" : "Read more →";
+      });
+    });
+  </script>
+
+</body>
+</html>
